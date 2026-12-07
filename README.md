@@ -48,7 +48,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=divyabisht2006&theme=tokyonight&no-frame=true&row=1"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=divyabisht2006&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
 </p>
 
 ## 📈 Contribution Graph
@@ -60,7 +60,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/divyabisht2006/divyabisht2006/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/divyabisht2006/divyabisht2006/output/github-contribution-grid-snake.svg" width="100%" />
 </p>
 
 ## 💻 Coding Profiles
