@@ -32,12 +32,29 @@
   <img src="https://img.shields.io/badge/DSA-In%20Progress-blue?style=flat-square"/>
 </p>
 
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics and contribution graph 
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=divyabisht2006&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyabisht2006&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="./assets/overview.dark.svg" width="90%" />
 </p>
+
+<p align="center">
+  <img src="./assets/lifetime.dark.svg" width="90%" />
+</p>
+
+<h2 align="center">💻 Most Used Languages</h2>
+
+<p align="center">
+  <img src="./assets/languages.dark.svg" width="75%" />
+</p>
+
+<h2 align="center">📈 Contribution Graph</h2>
+
+<p align="center">
+  <img src="./assets/contributions.dark.svg" width="100%" />
+</p>
+
 
 ## 🔥 GitHub Streak
 
@@ -51,11 +68,7 @@
   <img src="https://github-profile-trophy.vercel.app/?username=divyabisht2006&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
 </p>
 
-## 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyabisht2006&theme=tokyo-night&hide_border=true"/>
-</p>
 
 ## 🐍 Contribution Snake
 
